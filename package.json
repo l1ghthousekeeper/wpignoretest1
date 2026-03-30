@@ -1,0 +1,7 @@
+{
+  "name": "worldpay-test",
+  "version": "1.0.0",
+  "dependencies": {
+    "ms": "0.7.0"
+  }
+}
